@@ -22,28 +22,28 @@ button{padding:15px 25px;font-size:20px;border:none;border-radius:30px;margin:10
 <div class="q" id="q">Loading...</div>
 <div class="a" id="a"></div>
 </div>
-<button class="show" onclick="showAns()">👁️ Answer Dekha</button><br>
+<button class="show" onclick="showAns()">👁️ Show Answer</button><br>
 <button class="next" onclick="nextQ()">Next Question ➡️</button>
 <p>Follow: @galaxy_chandu</p>
 <script>
 let data=[
-["WBC count normal range kana?","4000 - 11000 / microlitre"],
-["Hb normal male re kete?","13 - 17 g/dL"],
-["Blood group O ke kahinki Universal Donor?","O re antigen nahin, sabu ku deipariba"],
-["ESR test kan paain?","Body re inflammation janiba paain"],
-["Platelet normal range?","1.5 - 4.5 Lakh"],
-["Diabetes test paain koun tube?","Fluoride tube - Grey cap"],
-["CBC paain koun tube?","EDTA tube - Purple cap"],
-["Malaria parasite kouthi dekhajaye?","RBC bhitare"],
-["Urine test re protein thile kan kahanti?","Proteinuria"],
-["HbA1c normal value?","Below 5.7%"]
+["What is the normal WBC count range?","4000 - 11000 / microlitre"],
+["What is the normal Haemoglobin level in males?","13 - 17 g/dL"],
+["Why is Blood Group O called Universal Donor?","Because O has no antigen, it can be given to all groups"],
+["What is ESR test used for?","To detect inflammation in the body"],
+["What is the normal Platelet count range?","1.5 - 4.5 Lakh / microlitre"],
+["Which tube is used for Blood Sugar test?","Fluoride Tube - Grey Cap"],
+["Which tube is used for CBC test?","EDTA Tube - Purple Cap"],
+["Where is Malaria parasite found?","Inside RBC"],
+["What is the presence of protein in urine called?","Proteinuria"],
+["What is the normal HbA1c value?","Below 5.7%"]
 ];
 let i=0;
 function load(){
 document.getElementById('count').innerText="Question "+(i+1)+" / "+data.length;
 document.getElementById('q').innerText=data[i][0];
 document.getElementById('a').style.display="none";
-document.getElementById('a').innerText="✅ Answer: "+data[i][1];
+document.getElementById('a').innerText="Answer: "+data[i][1];
 }
 function showAns(){document.getElementById('a').style.display="block";}
 function nextQ(){i=(i+1)%data.length;load();}
