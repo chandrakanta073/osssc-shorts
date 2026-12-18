@@ -1,1 +1,53 @@
-Hello OSSSC
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSSSC Shorts - Lab Tech</title>
+<style>
+body{margin:0;font-family:Arial;background:#000;color:#fff;text-align:center}
+.top{padding:12px;background:#ff0000;font-weight:bold;font-size:20px}
+.card{margin:20px;padding:20px;background:#1a1a1a;border-radius:20px;min-height:380px}
+.q{font-size:26px;font-weight:bold;line-height:1.4}
+.a{display:none;margin-top:20px;padding:15px;background:#00c853;border-radius:12px;font-size:22px}
+button{padding:15px 25px;font-size:20px;border:none;border-radius:30px;margin:10px;cursor:pointer}
+.show{background:#ffcc00}
+.next{background:#fff;color:#000}
+</style>
+</head>
+<body>
+<div class="top">🔥 OSSSC SHORTS - LAB TECH 🔥</div>
+<div class="card">
+<div id="count">Question 1 / 10</div><br>
+<div class="q" id="q">Loading...</div>
+<div class="a" id="a"></div>
+</div>
+<button class="show" onclick="showAns()">👁️ Answer Dekha</button><br>
+<button class="next" onclick="nextQ()">Next Question ➡️</button>
+<p>Follow: @galaxy_chandu</p>
+<script>
+let data=[
+["WBC count normal range kana?","4000 - 11000 / microlitre"],
+["Hb normal male re kete?","13 - 17 g/dL"],
+["Blood group O ke kahinki Universal Donor?","O re antigen nahin, sabu ku deipariba"],
+["ESR test kan paain?","Body re inflammation janiba paain"],
+["Platelet normal range?","1.5 - 4.5 Lakh"],
+["Diabetes test paain koun tube?","Fluoride tube - Grey cap"],
+["CBC paain koun tube?","EDTA tube - Purple cap"],
+["Malaria parasite kouthi dekhajaye?","RBC bhitare"],
+["Urine test re protein thile kan kahanti?","Proteinuria"],
+["HbA1c normal value?","Below 5.7%"]
+];
+let i=0;
+function load(){
+document.getElementById('count').innerText="Question "+(i+1)+" / "+data.length;
+document.getElementById('q').innerText=data[i][0];
+document.getElementById('a').style.display="none";
+document.getElementById('a').innerText="✅ Answer: "+data[i][1];
+}
+function showAns(){document.getElementById('a').style.display="block";}
+function nextQ(){i=(i+1)%data.length;load();}
+load();
+</script>
+</body>
+</html>
