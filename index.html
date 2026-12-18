@@ -1,42 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OSSSC Shorts - Lab Tech</title>
+<title>CK BioMystery - OSSSC Shorts</title>
 <style>
 body{margin:0;font-family:Arial;background:#000;color:#fff;text-align:center}
-.top{padding:12px;background:#ff0000;font-weight:bold;font-size:20px}
-.card{margin:20px;padding:20px;background:#1a1a1a;border-radius:20px;min-height:380px}
-.q{font-size:26px;font-weight:bold;line-height:1.4}
+.card{margin:20px;padding:20px;background:#1a1a1a;border-radius:20px}
+.q{font-size:26px;font-weight:bold}
 .a{display:none;margin-top:20px;padding:15px;background:#00c853;border-radius:12px;font-size:22px}
-button{padding:15px 25px;font-size:20px;border:none;border-radius:30px;margin:10px;cursor:pointer}
-.show{background:#ffcc00}
-.next{background:#fff;color:#000}
+button{padding:15px 25px;font-size:20px;border:none;border-radius:30px;margin:10px}
 </style>
 </head>
 <body>
-<div class="top">🔥 OSSSC SHORTS - LAB TECH 🔥</div>
+<h1>🔬 CK BioMystery 🔬</h1>
+<h2>OSSSC SHORTS - LAB TECH</h2>
 <div class="card">
 <div id="count">Question 1 / 10</div><br>
 <div class="q" id="q">Loading...</div>
 <div class="a" id="a"></div>
 </div>
-<button class="show" onclick="showAns()">👁️ Show Answer</button><br>
-<button class="next" onclick="nextQ()">Next Question ➡️</button>
-<p>Follow: @galaxy_chandu</p>
+<button style="background:#ffcc00" onclick="showAns()">Show Answer</button><br>
+<button style="background:#fff" onclick="nextQ()">Next Question</button>
+<p>Subscribe: CK BioMystery</p>
 <script>
 let data=[
 ["What is the normal WBC count range?","4000 - 11000 / microlitre"],
 ["What is the normal Haemoglobin level in males?","13 - 17 g/dL"],
-["Why is Blood Group O called Universal Donor?","Because O has no antigen, it can be given to all groups"],
-["What is ESR test used for?","To detect inflammation in the body"],
-["What is the normal Platelet count range?","1.5 - 4.5 Lakh / microlitre"],
+["Why is Blood Group O called Universal Donor?","Because O has no antigen"],
+["What is ESR test used for?","To detect inflammation"],
+["What is the normal Platelet count range?","1.5 - 4.5 Lakh"],
 ["Which tube is used for Blood Sugar test?","Fluoride Tube - Grey Cap"],
 ["Which tube is used for CBC test?","EDTA Tube - Purple Cap"],
 ["Where is Malaria parasite found?","Inside RBC"],
-["What is the presence of protein in urine called?","Proteinuria"],
-["What is the normal HbA1c value?","Below 5.7%"]
+["What is protein in urine called?","Proteinuria"],
+["What is normal HbA1c value?","Below 5.7%"]
 ];
 let i=0;
 function load(){
