@@ -1,50 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CK BioMystery - OSSSC Shorts</title>
+<title>CK BioMystery - QC 20 MCQ</title>
 <style>
-body{margin:0;font-family:Arial;background:#000;color:#fff;text-align:center}
-.card{margin:20px;padding:20px;background:#1a1a1a;border-radius:20px}
-.q{font-size:26px;font-weight:bold}
-.a{display:none;margin-top:20px;padding:15px;background:#00c853;border-radius:12px;font-size:22px}
-button{padding:15px 25px;font-size:20px;border:none;border-radius:30px;margin:10px}
+body{font-family:Arial;background:#0f172a;color:white;padding:20px}
+h1{color:#facc15;text-align:center}
+.q{background:#1e293b;padding:15px;margin:12px 0;border-radius:10px}
+button{background:#ef4444;color:white;padding:12px 20px;border:none;border-radius:8px;font-size:16px;width:100%;cursor:pointer}
+#result{text-align:center;font-size:22px;color:#22c55e;margin-top:20px;font-weight:bold}
 </style>
 </head>
 <body>
-<h1>🔬 CK BioMystery 🔬</h1>
-<h2>OSSSC SHORTS - LAB TECH</h2>
-<div class="card">
-<div id="count">Question 1 / 10</div><br>
-<div class="q" id="q">Loading...</div>
-<div class="a" id="a"></div>
-</div>
-<button style="background:#ffcc00" onclick="showAns()">Show Answer</button><br>
-<button style="background:#fff" onclick="nextQ()">Next Question</button>
-<p>Subscribe: CK BioMystery</p>
+<h1>CK BioMystery - QC 20 MCQ</h1>
+<p style="text-align:center">RRB | AIIMS CRE | OSSSC DHA | 2 Marks Pakka</p>
+
+<div id="quiz"></div>
+<button onclick="check()">Submit / Result Dekha</button>
+<div id="result"></div>
+
 <script>
-let data=[
-["What is the normal WBC count range?","4000 - 11000 / microlitre"],
-["What is the normal Haemoglobin level in males?","13 - 17 g/dL"],
-["Why is Blood Group O called Universal Donor?","Because O has no antigen"],
-["What is ESR test used for?","To detect inflammation"],
-["What is the normal Platelet count range?","1.5 - 4.5 Lakh"],
-["Which tube is used for Blood Sugar test?","Fluoride Tube - Grey Cap"],
-["Which tube is used for CBC test?","EDTA Tube - Purple Cap"],
-["Where is Malaria parasite found?","Inside RBC"],
-["What is protein in urine called?","Proteinuria"],
-["What is normal HbA1c value?","Below 5.7%"]
-];
-let i=0;
-function load(){
-document.getElementById('count').innerText="Question "+(i+1)+" / "+data.length;
-document.getElementById('q').innerText=data[i][0];
-document.getElementById('a').style.display="none";
-document.getElementById('a').innerText="Answer: "+data[i][1];
-}
-function showAns(){document.getElementById('a').style.display="block";}
-function nextQ(){i=(i+1)%data.length;load();}
-load();
-</script>
-</body>
-</html>
+const questions=[
+{q:"1. QC ra full form kana?",o:["Quality Control","Quick Check","Quality Care","Quantity Control"],a:0},
+{q:"2. Levey-Jennings chart re centre line kana?",o:["Mean","SD","Range","Median"],a:0},
+{q:"3. 1_2s rule ra artha?",o:["1 control 2SD bahare - Warning","1 control 2SD bhitare - Reject","2 control 1SD bahare","Sabhu thik"],a:0},
+{q:"4. Westgard 1_3s rule hele?",o:["Reject run","Accept run","Warning only","Repeat patient"],a:0},
+{q:"5. Internal QC kahaku kahanti?",o:["Daily lab re kiajiba QC","External agency QC","Patient sample","Reagent company QC"],a:0},
+{q:"6. External QC / EQAS ke karanti?",o:["Bahar agency","Lab technician nije","Doctor","Patient"],a:0},
+{q:"7. CV% formula?",o:["SD/Mean x 100","Mean/SD x 100","SD+Mean","Mean-SD"],a:0},
+{q:"8. Accuracy mane?",o:["True value pakhaku thiba","Bar bar same result","Fast
